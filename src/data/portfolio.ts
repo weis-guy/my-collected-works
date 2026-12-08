@@ -49,7 +49,7 @@ export const writings: Writing[] = [
     date: "2026",
     url: "https://nationalinterest.org/blog/middle-east-watch/why-there-was-no-alternative-to-the-jcpoa",
     category: "op-ed",
-    dek: "Opponents promised a better deal than the JCPOA. What they delivered was enrichment at 60 percent, no inspectors, and war.",
+    dek: "Iran's conduct since the deal was torn up in 2018 is the strongest evidence we have that it worked.",
   },
   {
     title: "Cracks in Civil-Military Trust are Widening",
