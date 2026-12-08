@@ -44,6 +44,14 @@ export const writings: Writing[] = [
     dek: "A journal article on maritime strategy and national security currently under review.",
   },
   {
+    title: "Why There Was No Alternative to the JCPOA",
+    outlet: "The National Interest",
+    date: "2026",
+    url: "https://nationalinterest.org/blog/middle-east-watch/why-there-was-no-alternative-to-the-jcpoa",
+    category: "op-ed",
+    dek: "Opponents of the Iran nuclear deal had a chance to show that a better agreement was possible, but failed.",
+  },
+  {
     title: "Cracks in Civil-Military Trust are Widening",
     outlet: "Defense Opinion",
     date: "2026",
